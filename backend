@@ -1,0 +1,12 @@
+# ZippUp Platform
+Complete multi-service on-demand platform
+
+## Quick Deploy to Vercel
+1. Connect this repo to Vercel
+2. Deploy automatically
+
+## Structure
+- web/ - React app
+- admin/ - Vue admin  
+- functions/ - Firebase backend
+- mobile/ - Flutter app
